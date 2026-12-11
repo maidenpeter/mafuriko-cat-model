@@ -1,6 +1,6 @@
 # Mafuriko
 
-Kenya Re catastrophe modelling hackathon · Team A · Nairobi Urban Flood Challenge
+Kenya Re risk modelling hackathon · Team A · Nairobi Urban Flood Challenge
 
 ## What this is
 

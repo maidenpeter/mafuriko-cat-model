@@ -1,6 +1,6 @@
 # Mafuriko: Team A build plan
 
-Nairobi Urban Flood Challenge · Kenya Re catastrophe modelling hackathon
+Nairobi Urban Flood Challenge · Kenya Re risk modelling hackathon
 
 ## 1. What we are building
 
